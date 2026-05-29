@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Authors>Meoiswa</Authors>
+    <Company></Company>
+    <Version>1.0.0.0</Version>
+    <Description>Mark items for NPC sale and get reminded when visiting NPC shops.</Description>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Copyright></Copyright>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="images\icon.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

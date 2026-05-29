@@ -1,0 +1,17 @@
+{
+  "Author": "Meoiswa",
+  "Name": "Sundried",
+  "Punchline": "Never forget your NPC shop sales again!",
+  "Description": "Mark items for NPC sale and get reminded to sell them at NPC shops.",
+  "InternalName": "Sundried",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "UI",
+    "convenience",
+    "items",
+    "trash",
+    "npc-shop",
+    "sell",
+    "inventory"
+  ]
+}
